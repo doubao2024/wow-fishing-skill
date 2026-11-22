@@ -1,0 +1,4 @@
+interface:
+  display_name: "魔兽钓鱼助手"
+  short_description: "用游戏声音和画面判断上钩，监控钓鱼技能并按目标停止"
+  default_prompt: "用 $wow-fishing 试跑一杆钓鱼，验证当前显示器上的音效、浮漂定位和收杆。"
