@@ -86,7 +86,7 @@ class BobberDetector:
         if self.before_cast is None or frame.dimensions != self.before_cast.dimensions:
             return None
         x0, x1 = round(width * 0.31), round(width * 0.69)
-        y0, y1 = round(height * 0.27), round(height * 0.56)
+        y0, y1 = round(height * 0.10), round(height * 0.56)
         scale = height / 1294
         if self.position is not None and local_only:
             x, y = self.position
